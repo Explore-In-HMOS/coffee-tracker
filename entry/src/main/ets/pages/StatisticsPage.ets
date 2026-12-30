@@ -22,10 +22,6 @@ struct StatisticsPage {
     const ctx = this.getUIContext().getHostContext() as Context;
     this.viewModel = new CaffeineViewModel(ctx);
     await this.loadStats();
-
-    emitter.on({ eventId: 1 }, async () => {
-      await this.loadStats();
-    });
   }
 
   private async loadStats() {
